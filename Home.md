@@ -2,8 +2,8 @@ Welcome to OpenMandrivaAssociation/distribution wiki
 ---
 
 
-## Useful pages:
+#### Useful pages:
 
-### [[Checklist for QA and testers]]
-### .
+##### [[Checklist for QA and testers]]
+##### .
 

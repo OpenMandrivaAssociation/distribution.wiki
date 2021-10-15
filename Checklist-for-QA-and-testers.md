@@ -13,12 +13,12 @@
 - [ ] Does ISO boot to graphical.target
 - [ ] Does autologin for live user work
 - [ ] Does default graphical desktop show after autologin
-- [ ] Is default graphical desktop useable (basics like menu, file manager, web browser) in live mode
+- [ ] Is [default graphical desktop useable](https://github.com/OpenMandrivaAssociation/distribution/wiki/Default-desktop-basic-applications-check) (basics like menu, file manager, web browser) **in live mode**
 - [ ] Does ISO boot in VirtualBox
 - [ ] Does ISO install in VirtualBox
 - [ ] Does ISO boot in your hardware
 - [ ] Does ISO install in your hardware
-- [ ] Is default graphical desktop useable (basics like menu, file manager, web browser) in installed system
+- [ ] Is [default graphical desktop useable](https://github.com/OpenMandrivaAssociation/distribution/wiki/Default-desktop-basic-applications-check) (basics like menu, file manager, web browser) **in installed system**
 
 
 ### ***Example 1:***

@@ -1,6 +1,7 @@
 
 ```
 ## Name/nickname:
+### Date:
 
 ### OpenMandriva release (cooker, rolling, rock):
 

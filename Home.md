@@ -1,4 +1,4 @@
-Welcome to OpenMandrivaAssociation/distribution wiki
+Welcome to OpenMandrivaAssociation - OpenMandriva Lx distribution wiki
 ---
 
 

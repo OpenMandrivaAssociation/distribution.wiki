@@ -1,6 +1,12 @@
 *Please note:*
 *This checklist is WIP*
 
+You can also download *ready-to-fill-in-and-submit* checklist file with command:
+
+`wget -O my-nickname_checklist.md https://raw.githubusercontent.com/OpenMandrivaAssociation/distribution/assets/documents/nickname_checklist.md`
+
+*(then rename your file by replacing `my-nickname` with your actual nickname before submitting checklist)*
+
 ## ***Checklist***
 
 *For QA and testers:*

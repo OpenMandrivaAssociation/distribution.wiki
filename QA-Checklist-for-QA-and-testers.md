@@ -10,9 +10,10 @@ You can also download *ready-to-fill-in-and-submit* checklist file with command:
 ## ***Checklist***
 
 *For QA and testers:*
-
+- [ ] Does ISO build without erros in logs
+- [ ] Does ISO carry only RPM files that match current release (i.e. release 4.5 means that disttag is omv4050)
 - [ ] Do md5 and sha1 checksums match
-- [ ] Does iso burn to usb stick
+- [ ] Does iso burn to usb stick (use isoimagewriter or similar)
 - [ ] Does the grub/boot screen appear
 - [ ] Do the options in grub/boot screen work
 - [ ] Does ISO boot to multi-user.target

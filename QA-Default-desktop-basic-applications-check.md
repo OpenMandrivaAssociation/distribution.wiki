@@ -78,6 +78,7 @@ Default desktop basic applications check
 - [ ] Display and Monitor - Display Configuration
 - [ ] Display and Monitor - Compositor
 - [ ] Display and Monitor - Gamma
+- [ ] Display and Monitor - Night Color
 - [ ] Audio
 - [ ] Multimedia
 - [ ] Power Management - Energy Saving

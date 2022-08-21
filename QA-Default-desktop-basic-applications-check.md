@@ -51,4 +51,4 @@ Perhaps:
 
 My thought is to keep this simple and emphasize the need to not just check but check and report. 
 
-All mistakes and omissions are mine alone...
+All mistakes and omissions are mine alone... Suggestions?

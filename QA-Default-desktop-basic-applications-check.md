@@ -84,6 +84,8 @@ Default desktop basic applications check
 
 ### Applications check
 
+#### _Features list:_
+
 - [ ] Do all apps in Application menu at least open
 - [ ] Do all apps om OM-Welcome 'Applications' pages install and open
 - [ ] OM-Welcome do all other items in OM-Welcome work

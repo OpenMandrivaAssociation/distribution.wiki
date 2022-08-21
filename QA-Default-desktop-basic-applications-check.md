@@ -13,6 +13,7 @@ Default desktop basic applications check
 0. Feature
 
 ### OM Control Center
+
 #### _Features list:_
 - [ ] Welcome
 - [ ] Software
@@ -25,6 +26,7 @@ Default desktop basic applications check
 - [ ] About
 
 ### OM Welcome
+
 #### _Features list:_
 - [ ] Welcome
 - [ ] Features 
@@ -43,6 +45,7 @@ Default desktop basic applications check
 - [ ] About
 
 ### KDE System Settings
+
 #### _Features list:_
 - [ ] Appearance
 #### Workspace
@@ -91,19 +94,7 @@ Default desktop basic applications check
 - [ ] About this System
 - [ ] Systemd
 
-...
-
-### ...
-
-(ben79 _2022-08-20_)
-
-Try to get something started on this. 
-
-This is "for release" software/applications check for OMLx Plasma ISOs. I believe this can be done on booted 'Live' ISO or freshly installed system. This is written more as a guide line than a checklist. But it could be turned in to a checklist.
-
-How do we want folks to report when they find things in this list not working? Bug report? Cooker matrix/telegram channel? Both? I like both.
-
-Applications check:
+### Applications check
 
 - [ ] Do all apps in Application menu at least open
 - [ ] Do all apps om OM-Welcome 'Applications' pages install and open
@@ -118,6 +109,5 @@ Applications check:
 Perhaps:
 - [ ] List of other apps thought to be important to our users or likely to be used by those new to OMLx. I would suggest a list of 10. OR should these be included in OM-Welcome?
 
-My thought is to keep this simple and emphasize the need to not just check but check and report. 
 
-All mistakes and omissions are mine alone... Suggestions?
+

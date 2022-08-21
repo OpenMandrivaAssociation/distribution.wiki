@@ -45,13 +45,13 @@ Default desktop basic applications check
 ### KDE System Settings
 #### _Features list:_
 - [ ] Appearance
-## Workspace
+#### Workspace
 - [ ] Workspace Behavior
 - [ ] Window Management
 - [ ] Shortcuts
 - [ ] Startup and Shutdown
 - [ ] Search
-## Personalization
+#### Personalization
 - [ ] Account Details
 - [ ] Regional Settings - Spell Check
 - [ ] Regional Settings - Time and Date
@@ -61,14 +61,14 @@ Default desktop basic applications check
 - [ ] Applications - Default Applications
 - [ ] KDE Wallet
 - [ ] Online Accounts
-## Network
+#### Network
 - [ ] Connections
 - [ ] Settings - Proxy
 - [ ] Settings - Connection Preferences
 - [ ] Settings - Cookies
 - [ ] Settings - Window Shares
 - [ ] Firewall
-## Hardware
+#### Hardware
 - [ ] Input Devices - Keyboard
 - [ ] Input Devices - Mouse
 - [ ] Input Devices - Game Controller
@@ -87,7 +87,7 @@ Default desktop basic applications check
 - [ ] Removable Storage - Digital Cameras
 - [ ] Removable Storage - Removable Devices
 - [ ] Storage Devices
-## System Administration
+#### System Administration
 - [ ] About this System
 - [ ] Systemd
 

@@ -91,6 +91,7 @@ Default desktop basic applications check
 - [ ] Power Management - Advanced Power Settings
 - [ ] Blue Tooth
 - [ ] KDE Connect
+- [ ] Printers
 - [ ] Removable Storage - Device Actions
 - [ ] Removable Storage - Digital Cameras
 - [ ] Removable Storage - Removable Devices

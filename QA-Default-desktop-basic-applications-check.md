@@ -12,28 +12,38 @@ Default desktop basic applications check
 0. Feature
 0. Feature
 
-### Application 3
+### OM Control Center
 #### _Features list:_
-1. Feature
-0. Feature
-0. Feature
+- [ ] Software
+- [ ] Hardware - Devices Configuration
+- [ ] Hardware - Local Disk Configuration
+- [ ] Networks
+- [ ] System - System
+- [ ] System - Desktop
+- [ ] Security
+- [ ] About
 
-### OM-Welcome
+### OM Welcome
 #### _Features list:_
 - [ ] Features 
 - [ ] OM Features
-- [ ] Office
-- [ ] Graphics
-- [ ] Internet
-- [ ] Multimedia
-- [ ] Development
-- [ ] Utility
-- [ ] Educational
-- [ ] Kids
-- [ ] Games
+- [ ] Application - Office
+- [ ] Application - Graphics
+- [ ] Application - Internet
+- [ ] Application - Multimedia
+- [ ] Application - Development
+- [ ] Application - Utility
+- [ ] Application - Educational
+- [ ] Application - Kids
+- [ ] Application - Games
 - [ ] Contribute
 - [ ] Repository
 - [ ] About
+
+### KDE System Settings (WIP)
+#### _Features list:_
+- [ ] Modules
+...
 
 ### ...
 

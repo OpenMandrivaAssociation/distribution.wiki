@@ -42,9 +42,55 @@ Default desktop basic applications check
 - [ ] Repository
 - [ ] About
 
-### KDE System Settings (WIP)
+### KDE System Settings
 #### _Features list:_
-- [ ] Modules
+- [ ] Appearance
+## Workspace
+- [ ] Workspace Behavior
+- [ ] Window Management
+- [ ] Shortcuts
+- [ ] Startup and Shutdown
+- [ ] Search
+## Personalization
+- [ ] Account Details
+- [ ] Regional Settings - Spell Check
+- [ ] Regional Settings - Time and Date
+- [ ] Accessibility
+- [ ] Applications - File Associations
+- [ ] Applications - Locations
+- [ ] Applications - Default Applications
+- [ ] KDE Wallet
+- [ ] Online Accounts
+## Network
+- [ ] Connections
+- [ ] Settings - Proxy
+- [ ] Settings - Connection Preferences
+- [ ] Settings - Cookies
+- [ ] Settings - Window Shares
+- [ ] Firewall
+## Hardware
+- [ ] Input Devices - Keyboard
+- [ ] Input Devices - Mouse
+- [ ] Input Devices - Game Controller
+- [ ] Input Devices - Touchpad
+- [ ] Display and Monitor - Display Configuration
+- [ ] Display and Monitor - Compositor
+- [ ] Display and Monitor - Gamma
+- [ ] Audio
+- [ ] Multimedia
+- [ ] Power Management - Energy Saving
+- [ ] Power Management - Activity Power Settings
+- [ ] Power Management - Advanced Power Settings
+- [ ] Blue Tooth
+- [ ] KDE Connect
+- [ ] Removable Storage - Device Actions
+- [ ] Removable Storage - Digital Cameras
+- [ ] Removable Storage - Removable Devices
+- [ ] Storage Devices
+## System Administration
+- [ ] About this System
+- [ ] Systemd
+
 ...
 
 ### ...

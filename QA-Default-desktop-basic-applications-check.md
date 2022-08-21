@@ -55,6 +55,8 @@ Default desktop basic applications check
 - [ ] Search
 #### Personalization
 - [ ] Account Details
+- [ ] Regional Settings - Language
+- [ ] Regional Settings - Formats
 - [ ] Regional Settings - Spell Check
 - [ ] Regional Settings - Time and Date
 - [ ] Accessibility

@@ -67,6 +67,7 @@ Default desktop basic applications check
 - [ ] Applications - Default Applications
 - [ ] KDE Wallet
 - [ ] Online Accounts
+- [ ] User Feedback
 #### Network
 - [ ] Connections
 - [ ] Settings - Proxy

@@ -14,6 +14,7 @@ Default desktop basic applications check
 
 ### OM Control Center
 #### _Features list:_
+- [ ] Welcome
 - [ ] Software
 - [ ] Hardware - Devices Configuration
 - [ ] Hardware - Local Disk Configuration

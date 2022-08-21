@@ -25,6 +25,7 @@ Default desktop basic applications check
 
 ### OM Welcome
 #### _Features list:_
+- [ ] Welcome
 - [ ] Features 
 - [ ] OM Features
 - [ ] Application - Office

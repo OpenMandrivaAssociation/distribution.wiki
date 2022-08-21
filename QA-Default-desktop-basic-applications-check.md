@@ -54,6 +54,8 @@ Default desktop basic applications check
 - [ ] Startup and Shutdown
 - [ ] Search
 #### Personalization
+- [ ] Notifications
+- [ ] Users
 - [ ] Account Details
 - [ ] Regional Settings - Language
 - [ ] Regional Settings - Formats

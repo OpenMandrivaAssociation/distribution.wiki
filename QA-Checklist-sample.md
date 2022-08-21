@@ -51,7 +51,7 @@
 - [ ] Does Application menu open
 - [ ] Does everything in Application menu working (icons, Help, Power/Session)
 
-### Application Testing:
+## Application Testing:
 
 - [ ] Do all apps in Application menu at least open
 - [ ] Do all apps om OM-Welcome 'Applications' pages install and open

@@ -18,11 +18,22 @@ Default desktop basic applications check
 0. Feature
 0. Feature
 
-### Application 4
+### OM-Welcome
 #### _Features list:_
-1. Feature
-0. Feature
-0. Feature
+- [ ] Features 
+- [ ] OM Features
+- [ ] Office
+- [ ] Graphics
+- [ ] Internet
+- [ ] Multimedia
+- [ ] Development
+- [ ] Utility
+- [ ] Educational
+- [ ] Kids
+- [ ] Games
+- [ ] Contribute
+- [ ] Repository
+- [ ] About
 
 ### ...
 

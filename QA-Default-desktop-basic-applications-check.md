@@ -35,7 +35,18 @@ Default desktop basic applications check
 ### KDE System Settings
 
 #### _Features list:_
-- [ ] Appearance
+- [ ] Appearance - Global Theme
+- [ ] Appearance - Application Style
+- [ ] Appearance - Plasma Style
+- [ ] Appearance - Colors
+- [ ] Appearance - Window Decorations
+- [ ] Appearance - Fonts
+- [ ] Appearance - Icons
+- [ ] Appearance - Cursors
+- [ ] Appearance - Launch Feedback
+- [ ] Appearance - Font Management
+- [ ] Appearance - Splash Screen
+- [ ] Appearance - Boot Splash Screen
 #### Workspace
 - [ ] Workspace Behavior
 - [ ] Window Management

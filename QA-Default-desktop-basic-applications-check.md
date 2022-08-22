@@ -117,15 +117,5 @@ Default desktop basic applications check
 Perhaps:
 - [ ] List of other apps thought to be important to our users or likely to be used by those new to OMLx. I would suggest a list of 10. OR should these be included in OM-Welcome?
 
-### Application 1
-#### _Features list:_
-1. Feature
-0. Feature
-0. Feature
 
-### Application 2
-#### _Features list:_
-1. Feature
-0. Feature
-0. Feature
 

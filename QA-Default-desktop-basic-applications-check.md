@@ -1,7 +1,5 @@
 - [OM Control Center](#om-control-center)
-
 - [OM Welcome](#om-welcome)
-
 - [KDE System Settings](#kde-system-settings)
   * [Appearance](#Appearance)
   * [Workspace](#workspace)
@@ -12,7 +10,6 @@
 - [Applications check](#applications-check)
 
 ### OM Control Center
-#### Features list
 - [ ] Welcome
 - [ ] Software
 - [ ] Hardware - Devices Configuration
@@ -24,7 +21,6 @@
 - [ ] About
 
 ### OM Welcome
-#### Features list
 - [ ] Welcome
 - [ ] Features 
 - [ ] OM Features
@@ -42,7 +38,6 @@
 - [ ] About
 
 ### KDE System Settings
-#### Features list
 - [ ] Appearance - Global Theme
 - [ ] Appearance - Application Style
 - [ ] Appearance - Plasma Style

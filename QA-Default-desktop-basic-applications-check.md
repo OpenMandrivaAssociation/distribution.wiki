@@ -1,7 +1,7 @@
 - [OM Control Center](#om-control-center)
-  * [Features list](#-features-list--)
+
 - [OM Welcome](#om-welcome)
-  * [Features list](#-features-list---2)
+
 - [KDE System Settings](#kde-system-settings)
   * [Appearance](#Appearance)
   * [Workspace](#workspace)
@@ -11,10 +11,8 @@
   * [System Administration](#system-administration)
 - [Applications check](#applications-check)
 
-
 ### OM Control Center
-
-#### _Features list:_
+#### Features list
 - [ ] Welcome
 - [ ] Software
 - [ ] Hardware - Devices Configuration
@@ -26,8 +24,7 @@
 - [ ] About
 
 ### OM Welcome
-
-#### _Features list:_
+#### Features list
 - [ ] Welcome
 - [ ] Features 
 - [ ] OM Features
@@ -45,8 +42,7 @@
 - [ ] About
 
 ### KDE System Settings
-
-#### _Features list:_
+#### Features list
 - [ ] Appearance - Global Theme
 - [ ] Appearance - Application Style
 - [ ] Appearance - Plasma Style
@@ -113,9 +109,7 @@
 - [ ] Systemd
 
 ### Applications check
-
-#### _Features list:_
-
+#### Features list
 - [ ] Do all apps in Application menu at least open
 - [ ] Do all apps om OM-Welcome 'Applications' pages install and open
 - [ ] OM-Welcome do all other items in OM-Welcome work

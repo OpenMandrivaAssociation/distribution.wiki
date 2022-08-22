@@ -38,6 +38,7 @@
 - [ ] About
 
 ### KDE System Settings
+#### Appearance
 - [ ] Appearance - Global Theme
 - [ ] Appearance - Application Style
 - [ ] Appearance - Plasma Style

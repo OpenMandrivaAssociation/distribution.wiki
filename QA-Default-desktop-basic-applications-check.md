@@ -1,5 +1,20 @@
 Default desktop basic applications check
 
+- [OM Control Center](#om-control-center)
+  * [_Features list:_](#-features-list--)
+- [OM Welcome](#om-welcome)
+  * [_Features list:_](#-features-list---1)
+- [KDE System Settings](#kde-system-settings)
+  * [_Features list:_](#-features-list---2)
+  * [Workspace](#workspace)
+  * [Personalization](#personalization)
+  * [Network](#network)
+  * [Hardware](#hardware)
+  * [System Administration](#system-administration)
+- [Applications check](#applications-check)
+  * [_Features list:_](#-features-list---3)
+
+
 ### OM Control Center
 
 #### _Features list:_

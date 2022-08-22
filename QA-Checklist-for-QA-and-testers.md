@@ -31,6 +31,7 @@ You can also download *ready-to-fill-in-and-submit* checklist file with command:
 - [ ] Does everything in menu panel and system tray work
 - [ ] Do all icons on desktop work
 - [ ] Does Calamares open and work correctly
+- [ ] Does Calamares write installation log correctly
 - [ ] Do links on Calamares open correctly
 - [ ] Does Application menu open
 - [ ] Does everything in Application menu working (icons, Help, Power/Session)

@@ -6,5 +6,5 @@ Welcome to OpenMandrivaAssociation - OpenMandriva Lx distribution wiki
 ### QA
 
 - [[QA/Checklist for QA and testers]]
-- .
+- [[QA/Default desktop basic applications check]]
 

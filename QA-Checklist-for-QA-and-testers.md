@@ -42,10 +42,9 @@ You can also download *ready-to-fill-in-and-submit* checklist file with command:
 - [ ] Do all apps om OM-Welcome 'Applications' pages install and open
 - [ ] OM-Welcome do all other items in OM-Welcome work
 - [ ] OM-Welcome is information displayed correct
-- [ ] OM Control Center all entries working
 - [ ] Software Repository Selector aka: om-repo-picker working
 - [ ] Update Configuration working
-- [ ] Desktop Presets working
+- [ ] Desktop Presets working (only Plasma5 for now)
 - [ ] KDE System Settings are all modules working
 
 ### ***Example 1:***
